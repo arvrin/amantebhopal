@@ -1311,7 +1311,7 @@
           "dietary": [
             "veg"
           ],
-          "price": 30,
+          "price": 49,
           "isAvailable": true
         },
         {
@@ -1322,7 +1322,7 @@
           "dietary": [
             "veg"
           ],
-          "price": 35,
+          "price": 99,
           "isAvailable": true
         },
         {
@@ -1333,7 +1333,7 @@
           "dietary": [
             "veg"
           ],
-          "price": 45,
+          "price": 129,
           "isAvailable": true
         },
         {
@@ -1344,7 +1344,7 @@
           "dietary": [
             "veg"
           ],
-          "price": 59,
+          "price": 129,
           "isAvailable": true
         },
         {
@@ -1443,7 +1443,7 @@
           "dietary": [
             "veg"
           ],
-          "price": 169,
+          "price": 249,
           "isAvailable": true
         },
         {
@@ -1454,7 +1454,7 @@
           "dietary": [
             "veg"
           ],
-          "price": 179,
+          "price": 249,
           "isAvailable": true
         },
         {
@@ -1465,7 +1465,7 @@
           "dietary": [
             "veg"
           ],
-          "price": 179,
+          "price": 249,
           "isAvailable": true
         },
         {
@@ -1476,7 +1476,7 @@
           "dietary": [
             "veg"
           ],
-          "price": 199,
+          "price": 249,
           "isAvailable": true
         },
         {
@@ -1498,7 +1498,7 @@
           "dietary": [
             "veg"
           ],
-          "price": 259,
+          "price": 299,
           "isAvailable": true
         },
         {
@@ -1509,7 +1509,7 @@
           "dietary": [
             "veg"
           ],
-          "price": 299,
+          "price": 349,
           "isAvailable": true
         },
         {
@@ -1531,7 +1531,7 @@
           "dietary": [
             "veg"
           ],
-          "price": 459,
+          "price": 499,
           "isAvailable": true
         }
       ]
