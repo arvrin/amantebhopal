@@ -52,7 +52,7 @@
           "description": "Crisp lentil doughnuts with sambar and chutney",
           "category": "indian-breakfast",
           "dietary": ["veg"],
-          "price": 135,
+          "price": 299,
           "isAvailable": true
         },
         {
@@ -150,7 +150,7 @@
           "description": "Steamed oats and lentil cakes with sambar and chutney",
           "category": "south-indian-breakfast",
           "dietary": ["veg"],
-          "price": 159,
+          "price": 199,
           "isAvailable": true
         },
         {
@@ -186,7 +186,7 @@
           "description": "Dosa filled with spiced cottage cheese and vegetables",
           "category": "south-indian-breakfast",
           "dietary": ["veg"],
-          "price": 229,
+          "price": 299,
           "isAvailable": true
         }
       ]
@@ -294,7 +294,7 @@
           "description": "Broken wheat porridge cooked with Jain-friendly spices",
           "category": "healthy-breakfast",
           "dietary": ["veg", "jain"],
-          "price": 209,
+          "price": 299,
           "isAvailable": true
         }
       ]
@@ -347,7 +347,7 @@
           "description": "Chilled sweetened yogurt drink",
           "category": "breakfast-beverages",
           "dietary": ["veg"],
-          "price": 129,
+          "price": 149,
           "isAvailable": true
         },
         {

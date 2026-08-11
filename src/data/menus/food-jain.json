@@ -143,7 +143,7 @@
             "veg",
             "jain"
           ],
-          "price": 159,
+          "price": 299,
           "isAvailable": true
         },
         {
@@ -155,7 +155,7 @@
             "veg",
             "jain"
           ],
-          "price": 199,
+          "price": 399,
           "isAvailable": true
         },
         {
@@ -388,7 +388,7 @@
             "veg",
             "jain"
           ],
-          "price": 129,
+          "price": 149,
           "isAvailable": true
         }
       ]
